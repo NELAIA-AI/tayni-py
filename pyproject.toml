@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tayni"
+version = "0.1.0"
+description = "Python bindings for TAYNI - Typed AI Native Instructions compiler"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [
+    { name = "NELAIA-AI", email = "contact@nelaia.ai" }
+]
+keywords = [
+    "tayni",
+    "compiler",
+    "ai",
+    "code-generation",
+    "native",
+    "tiny-binaries"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Compilers",
+    "Topic :: Software Development :: Code Generators",
+]
+dependencies = [
+    "httpx>=0.24.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-asyncio>=0.21",
+]
+
+[project.urls]
+Homepage = "https://github.com/NELAIA-AI/tayni"
+Documentation = "https://github.com/NELAIA-AI/tayni#readme"
+Repository = "https://github.com/NELAIA-AI/tayni-py"
+Issues = "https://github.com/NELAIA-AI/tayni/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tayni"]
